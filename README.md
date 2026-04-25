@@ -21,7 +21,7 @@ Predicts the species of an iris flower based on 4 measurements.
 ## How to run
 
 ### 1. Clone the project
-git clone https://github.com/YOURUSERNAME/iris-classifier.git
+git clone https://github.com/shindecs1842004-source/iris-classifier.git
 
 ### 2. Create virtual environment
 python -m venv venv
